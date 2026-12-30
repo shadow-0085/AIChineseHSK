@@ -1,0 +1,19 @@
+HSK × Nancy 原型交付包
+原型版本：b44dcb6
+
+1. HSK-Nancy-Demo.html · 单文件离线演示
+   解压后用 Chrome 打开，从 HSK 问卷开始。图片、课堂语音和 Nancy 视频已内嵌，无需联网、安装或启动服务。这个文件可以单独使用。
+   保留原有 Nancy 课堂、自学分支、语言切换和演示控制。手机浏览器若要显示课堂演示控制，可在打开首页后在地址末尾的 # 之前加入 ?demo=1。
+
+2. source/ · 可修改的原型源码（含运行所需素材）
+   打开 source/index.html 走完整流程。原始目录结构和素材路径保留，不需要独立素材文件夹才能运行。
+   修改后可在 source/ 里运行 node tools/build-standalone.cjs，重新生成单文件演示。生成过程无需安装额外依赖。
+   如需验证单文件演示，安装 Playwright 和 Chrome 后可运行 node tools/check-standalone.cjs。
+
+3. assets/ · 独立素材
+   nancy/：人物静帧、待机视频、口播视频与动画后备素材。
+   classroom-backgrounds/：黑板与课桌。
+   lesson-illustrations/：生词、课文与语法配图。
+   lesson-audio/：课堂口播、范读、课文和反馈音频。
+
+建议使用桌面 Chrome 打开本地文件。若在聊天工具中收到，请先解压，在浏览器中打开 HTML，不要使用聊天工具的文件预览。原型跟读是模拟反馈，不调用麦克风。
